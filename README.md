@@ -1,59 +1,83 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,50:FF6B00,100:0A0A0A&height=200&section=header&text=LUIZ%20HENRIQUE&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=34&desc=Data%20and%20AI%20Engineer%20%7C%20Computer%20Science&descAlignY=52&descAlign=50)
+<img src="img/capa.png" alt="Luiz Henrique, desenvolvedor full-stack. Sistemas web, dados e inteligência artificial, do banco à tela." width="100%">
 
-![pacman](https://raw.githubusercontent.com/luiz199/luiz199/master/pacman-eater.svg)
+Sou desenvolvedor full-stack em Rio Branco, Acre. Construo sistemas web completos: modelagem do banco, API, autenticação, interface e publicação. Trabalho principalmente com TypeScript, Next.js e MongoDB, e uso inteligência artificial onde ela resolve um problema de verdade.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A0A0A?style=flat-square&logo=linkedin&logoColor=FF6B00)](https://www.linkedin.com/in/luiz-henrique-souza-da-silva-17252b403)
-[![GitHub](https://img.shields.io/badge/GitHub-0A0A0A?style=flat-square&logo=github&logoColor=FF6B00)](https://github.com/luiz199)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0A0A0A?style=flat-square&logo=vercel&logoColor=FF6B00)](https://luiz199.github.io/professional-systems/portfolio/)
-[![Lattes](https://img.shields.io/badge/Lattes-0A0A0A?style=flat-square&logo=googlescholar&logoColor=FF6B00)](https://lattes.cnpq.br/7486657973350349)
+Aberto a conversar sobre vagas e projetos. O jeito mais rápido de falar comigo é por [e-mail](mailto:luizhenriquedevsec@gmail.com) ou pelo [LinkedIn](https://www.linkedin.com/in/luiz-henrique-souza-da-silva-17252b403).
 
-## Counters
+## Projetos em destaque
 
-![Followers](https://img.shields.io/github/followers/luiz199?style=for-the-badge&color=FF6B00&label=Followers&labelColor=0A0A0A)
-![Stars](https://img.shields.io/github/stars/luiz199?style=for-the-badge&color=FF6B00&label=Stars&labelColor=0A0A0A)
-![Repos](https://img.shields.io/badge/Repos-7-FF6B00?style=for-the-badge&labelColor=0A0A0A)
-![Activity](https://img.shields.io/github/commit-activity/y/luiz199/luiz199?color=FF6B00&labelColor=0A0A0A&style=for-the-badge&label=Commits)
-![Size](https://img.shields.io/github/repo-size/luiz199/luiz199?color=FF6B00&labelColor=0A0A0A&style=for-the-badge&label=Size&logo=github)
-![Updated](https://img.shields.io/github/last-commit/luiz199/luiz199?color=FF6B00&labelColor=0A0A0A&style=for-the-badge&label=Updated&logo=github)
-![Visits](https://komarev.com/ghpvc/?username=luiz199&label=Visits&color=FF6B00&style=for-the-badge&labelColor=0A0A0A)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://eudoria-vercel.vercel.app"><img src="img/eudoria.webp" alt="Página inicial do Eudoria, com um dragão verde em 3D"></a>
+<h3>Eudoria</h3>
+<p>RPG 3D que roda no navegador, no computador e no celular, com contas, loja, ranking, painel administrativo e chefes enfrentados por todos os jogadores ao mesmo tempo. Em beta.</p>
+<p>Next.js, React Three Fiber, TypeScript, MongoDB</p>
+<p><a href="https://eudoria-vercel.vercel.app">Abrir o jogo</a> (código privado)</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/luiz199/datamind-school-system"><img src="img/eduplan.webp" alt="Painel do coordenador no EduPlan, com gráficos de planos de aula"></a>
+<h3>EduPlan Manager</h3>
+<p>Gestão de planos de aula para escolas. O professor envia, o coordenador aprova ou pede correção, e a direção acompanha por gráficos e relatórios.</p>
+<p>Next.js, TypeScript, MongoDB, Recharts</p>
+<p><a href="https://github.com/luiz199/datamind-school-system">Ver código</a></p>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://github.com/luiz199/aura-ai"><img src="img/aura.webp" alt="Tela de merenda escolar do Aura AI, com produtos e validades"></a>
+<h3>Aura AI</h3>
+<p>Assistente com chat por inteligência artificial e leitura de imagens, junto com um controle de merenda escolar que avisa o que está vencendo.</p>
+<p>Next.js, TypeScript, OpenAI, MongoDB, JWT</p>
+<p><a href="https://github.com/luiz199/aura-ai">Ver código</a></p>
+</td>
+<td valign="top">
+<a href="https://github.com/luiz199/mimos-personalizados"><img src="img/mimos.webp" alt="Página inicial da loja Mimos e Personalizados"></a>
+<h3>Mimos e Personalizados</h3>
+<p>Loja virtual de presentes personalizados, com catálogo, carrinho, painel administrativo e pedido pelo WhatsApp.</p>
+<p>Next.js, TypeScript, Tailwind CSS</p>
+<p><a href="https://github.com/luiz199/mimos-personalizados">Ver código</a></p>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://github.com/luiz199/datamind-weather"><img src="img/weather.webp" alt="Previsão do tempo para Londres no DataMind Weather"></a>
+<h3>DataMind Weather</h3>
+<p>Previsão do tempo de cinco dias, com busca por cidade ou pela localização do aparelho.</p>
+<p>Next.js, TypeScript, API OpenWeather</p>
+<p><a href="https://github.com/luiz199/datamind-weather">Ver código</a></p>
+</td>
+<td valign="top">
+<a href="https://github.com/luiz199/professional-systems"><img src="img/sistemas.webp" alt="Tela de entrada do sistema para restaurantes"></a>
+<h3>Sistemas de gestão</h3>
+<p>Restaurante, academia e clínica veterinária: mapa de mesas e comanda, alunos e financeiro, agenda e estoque.</p>
+<p>JavaScript, Alpine.js, Next.js, Tailwind CSS</p>
+<p><a href="https://github.com/luiz199/professional-systems">Ver código</a></p>
+</td>
+</tr>
+</table>
 
-## Terminal
+## Com o que trabalho
 
-![terminal](https://raw.githubusercontent.com/luiz199/luiz199/master/profile-terminal.svg)
+| Área | Ferramentas |
+|---|---|
+| Interface | TypeScript, React, Next.js, Tailwind CSS, Framer Motion, Three.js |
+| Servidor | Node.js, APIs REST, autenticação por sessão e JWT, controle de acesso por cargo |
+| Dados | MongoDB, relatórios e gráficos, importação e exportação em CSV e PDF |
+| Inteligência artificial | API da OpenAI para conversa e leitura de imagens |
+| Entrega | Git, GitHub, Vercel |
 
-## Skills
+## Formação
 
-![skills](https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,alpinejs,figma,html,css,js,nodejs,python,nestjs,mongodb,git,vercel,github,docker,kubernetes,postgres,prisma,redis,graphql,fastapi,aws,linux,bash,tensorflow,pytorch,rust,go,threejs,vite,firebase,jest,c,cpp&perline=12)
+- Ciência da Computação, UNIBF
+- MBA em Data Warehouse e BI, UNIBF
+- Licenciatura em Matemática, UNOPAR
+- Iniciação científica (PICT/CNPq)
 
-## Stats
+Currículo acadêmico completo no [Lattes](https://lattes.cnpq.br/7486657973350349).
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=luiz199&theme=dark&background=0A0A0A&border=FF6B00&ring=FF6B00&fire=FF6B00&currStreakNum=FF6B00&sideNums=FF6B00&currStreakLabel=FF6B00&sideLabels=FF6B00&dates=888888" alt="streak">
-</p>
+## Contato
 
-## Projects
+[luizhenriquedevsec@gmail.com](mailto:luizhenriquedevsec@gmail.com) &nbsp; [LinkedIn](https://www.linkedin.com/in/luiz-henrique-souza-da-silva-17252b403) &nbsp; [Lattes](https://lattes.cnpq.br/7486657973350349)
 
-[![datamind-weather](https://img.shields.io/badge/datamind--weather-0A0A0A?style=for-the-badge&logo=github&logoColor=FF6B00&label=Weather&labelColor=0A0A0A)](https://github.com/luiz199/datamind-weather)
-[![aura-ai](https://img.shields.io/badge/aura--ai-0A0A0A?style=for-the-badge&logo=github&logoColor=FF6B00&label=AI&labelColor=0A0A0A)](https://github.com/luiz199/aura-ai)
-[![professional-systems](https://img.shields.io/badge/professional--systems-0A0A0A?style=for-the-badge&logo=github&logoColor=FF6B00&label=Systems&labelColor=0A0A0A)](https://github.com/luiz199/professional-systems)
-
-[![mimos-personalizados](https://img.shields.io/badge/mimos--personalizados-0A0A0A?style=for-the-badge&logo=github&logoColor=FF6B00&label=Mimos&labelColor=0A0A0A)](https://github.com/luiz199/mimos-personalizados)
-[![datamind-school-system](https://img.shields.io/badge/datamind--school--system-0A0A0A?style=for-the-badge&logo=github&logoColor=FF6B00&label=School&labelColor=0A0A0A)](https://github.com/luiz199/datamind-school-system)
-[![vibe-coding-platform](https://img.shields.io/badge/vibe--coding--platform-0A0A0A?style=for-the-badge&logo=github&logoColor=FF6B00&label=Vibe&labelColor=0A0A0A)](https://github.com/luiz199/vibe-coding-platform)
-
-## Recent Activity
-
-<!--RECENT_ACTIVITY--><!--/RECENT_ACTIVITY-->
-
----
-
-## Contact
-
-[![Email](https://img.shields.io/badge/Email-0A0A0A?style=for-the-badge&logo=gmail&logoColor=FF6B00)](mailto:luizhenriquedevsec@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=FF6B00)](https://www.linkedin.com/in/luiz-henrique-souza-da-silva-17252b403)
-[![GitHub](https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=FF6B00)](https://github.com/luiz199)
-[![Instagram](https://img.shields.io/badge/Instagram-0A0A0A?style=for-the-badge&logo=instagram&logoColor=FF6B00)](https://www.instagram.com/aidatamind)
-[![Lattes](https://img.shields.io/badge/Lattes-0A0A0A?style=for-the-badge&logo=googlescholar&logoColor=FF6B00)](https://lattes.cnpq.br/7486657973350349)
-[![Spotify](https://img.shields.io/badge/Spotify-0A0A0A?style=for-the-badge&logo=spotify&logoColor=FF6B00)](https://open.spotify.com/user/31b7f7cq7oqybewb6zpdvqrdauoe)
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,50:FF6B00,100:0A0A0A&height=100&section=footer)
+<sub>As telas usam dados de exemplo.</sub>
