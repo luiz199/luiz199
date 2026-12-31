@@ -16,38 +16,22 @@ Aberto a conversar sobre vagas e projetos. O jeito mais rápido de falar comigo 
 <p><a href="https://eudoria-vercel.vercel.app">Abrir o jogo</a> (código privado)</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/luiz199/datamind-school-system"><img src="img/eduplan.webp" alt="Painel do coordenador no EduPlan, com gráficos de planos de aula"></a>
-<h3>EduPlan Manager</h3>
-<p>Gestão de planos de aula para escolas. O professor envia, o coordenador aprova ou pede correção, e a direção acompanha por gráficos e relatórios.</p>
-<p>Next.js, TypeScript, MongoDB, Recharts</p>
-<p><a href="https://github.com/luiz199/datamind-school-system">Ver código</a></p>
-</td>
-</tr>
-<tr>
-<td valign="top">
 <a href="https://github.com/luiz199/aura-ai"><img src="img/aura.webp" alt="Tela de merenda escolar do Aura AI, com produtos e validades"></a>
 <h3>Aura AI</h3>
 <p>Assistente com chat por inteligência artificial e leitura de imagens, junto com um controle de merenda escolar que avisa o que está vencendo.</p>
 <p>Next.js, TypeScript, OpenAI, MongoDB, JWT</p>
 <p><a href="https://github.com/luiz199/aura-ai">Ver código</a></p>
 </td>
-<td valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/luiz199/mimos-personalizados"><img src="img/mimos.webp" alt="Página inicial da loja Mimos e Personalizados"></a>
 <h3>Mimos e Personalizados</h3>
 <p>Loja virtual de presentes personalizados, com catálogo, carrinho, painel administrativo e pedido pelo WhatsApp.</p>
 <p>Next.js, TypeScript, Tailwind CSS</p>
 <p><a href="https://github.com/luiz199/mimos-personalizados">Ver código</a></p>
 </td>
-</tr>
-<tr>
-<td valign="top">
-<a href="https://github.com/luiz199/datamind-weather"><img src="img/weather.webp" alt="Previsão do tempo para Londres no DataMind Weather"></a>
-<h3>DataMind Weather</h3>
-<p>Previsão do tempo de cinco dias, com busca por cidade ou pela localização do aparelho.</p>
-<p>Next.js, TypeScript, API OpenWeather</p>
-<p><a href="https://github.com/luiz199/datamind-weather">Ver código</a></p>
-</td>
-<td valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/luiz199/professional-systems"><img src="img/sistemas.webp" alt="Tela de entrada do sistema para restaurantes"></a>
 <h3>Sistemas de gestão</h3>
 <p>Restaurante, academia e clínica veterinária: mapa de mesas e comanda, alunos e financeiro, agenda e estoque.</p>
