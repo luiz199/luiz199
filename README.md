@@ -1,4 +1,4 @@
-<img src="img/capa.png" alt="Luiz Henrique, desenvolvedor full-stack. Sistemas web, dados e inteligência artificial, do banco à tela." width="100%">
+<img src="img/capa.svg" alt="Luiz Henrique, desenvolvedor full-stack. Sistemas web, dados e inteligência artificial, do banco à tela." width="100%">
 
 Sou desenvolvedor full-stack em Rio Branco, Acre. Construo sistemas web completos: modelagem do banco, API, autenticação, interface e publicação. Trabalho principalmente com TypeScript, Next.js e MongoDB, e uso inteligência artificial onde ela resolve um problema de verdade.
 
@@ -9,7 +9,7 @@ Aberto a conversar sobre vagas e projetos. O jeito mais rápido de falar comigo 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://eudoria-vercel.vercel.app"><img src="img/eudoria.webp" alt="Página inicial do Eudoria, com um dragão verde em 3D"></a>
+<a href="https://eudoria-vercel.vercel.app"><img src="img/eudoria-animado.webp" alt="Trecho do Eudoria: um cavaleiro anda pela vila, pelo campo e pela praça à noite"></a>
 <h3>Eudoria</h3>
 <p>RPG 3D que roda no navegador, no computador e no celular, com contas, loja, ranking, painel administrativo e chefes enfrentados por todos os jogadores ao mesmo tempo. Em beta.</p>
 <p>Next.js, React Three Fiber, TypeScript, MongoDB</p>
